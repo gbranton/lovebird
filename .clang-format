@@ -1,0 +1,15 @@
+BasedOnStyle: Google
+
+AccessModifierOffset: -2
+AlignAfterOpenBracket: true
+AllowShortLambdasOnASingleLine: All
+BreakAfterOpenBracketFunction: true
+ContinuationIndentWidth: 8
+IndentWidth: 4
+InsertBraces: true
+PackArguments:
+    BinPack: OnePerLine
+PackConstructorInitializers: CurrentLine
+PackParameters:
+    BinPack: OnePerLine
+Standard: c++26
