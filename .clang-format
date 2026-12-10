@@ -8,6 +8,7 @@ BreakAfterOpenBracketFunction: true
 ContinuationIndentWidth: 8
 IndentWidth: 4
 InsertBraces: true
+NamespaceIndentation: Inner
 PackArguments:
     BinPack: OnePerLine
 PackConstructorInitializers: CurrentLine
