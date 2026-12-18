@@ -1,0 +1,21 @@
+BasedOnStyle: Google
+
+Language: Cpp
+Standard: c++26
+
+# Indentation
+IndentWidth: 4
+ContinuationIndentWidth: 8
+AccessModifierOffset: -4
+NamespaceIndentation: Inner
+
+# Line breaks
+LineEnding: LF
+AllowShortFunctionsOnASingleLine: None
+BreakAfterAttributes: Never
+BreakAfterOpenBracketFunction: true
+InsertNewlineAtEOF: true
+PackArguments:
+  BinPack: OnePerLine
+PackParameters:
+  BinPack: OnePerLine
